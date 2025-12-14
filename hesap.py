@@ -1,0 +1,6 @@
+a = int(input())
+b = int(input())
+print ("toplama " + str(a + b))
+print ("çıkarma " + str(a - b))
+print ("çarpma " + str(a * b))
+print ("bölme " + str(a / b))
